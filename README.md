@@ -7,7 +7,7 @@ Chrome 扩展：点击工具栏图标，全局切换「SDR 优先」和「原始
 Chrome extension: click the toolbar icon to toggle SDR preference globally across HTTP/HTTPS pages. Reload playing pages to renegotiate streams. Compatibility depends on the player.
 
 **仓库 / Repo:** https://github.com/ZhangJP-wh/chrome-hdr-toggle  
-**版本 / Version:** 1.1.4
+**版本 / Version:** 1.1.5
 
 ## 给电脑小白：一分钟安装 / 1-minute install
 
@@ -75,6 +75,10 @@ No servers, telemetry, cookie access or uploads. Local storage contains only the
 Includes simulated capability and toggle tests. Real-site, DRM and HDR-display compatibility is not comprehensively verified.
 
 ## 变更 / Changelog
+
+### 1.1.5
+
+工具栏提示同时显示当前模式及点击后的动作。加深 AUTO 与 SDR 徽标背景，并以红底感叹号标明设置异常。
 
 ### 1.1.4
 
